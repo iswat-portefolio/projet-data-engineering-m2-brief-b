@@ -1,0 +1,7 @@
+module,instructions_totales,instructions_couvertes,instructions_non_couvertes,branches_totales,branches_couvertes,couverture_pct
+__init__.py,0,0,0,0,0,100.0
+utils.py,36,35,1,6,5,95.24
+config.py,27,25,2,2,0,86.21
+collect_communes.py,74,61,13,26,16,77.0
+collect_hubeau.py,257,168,89,84,48,63.34
+run_ingestion.py,51,0,51,20,0,0.0

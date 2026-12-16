@@ -1,0 +1,34 @@
+{
+  "config": {
+    "url": "https://hubeau.eaufrance.fr/api/v1/qualite_eau_potable/resultats_dis",
+    "params": {
+      "code_departement": "78",
+      "date_min_prelevement": "2025-01-01",
+      "date_max_prelevement": "2025-01-07",
+      "size": 100,
+      "page": 1
+    }
+  },
+  "lot_id": "2025-01-01_2025-01-07_ebc18e2c808e",
+  "page": 9,
+  "next_url": null,
+  "premiere_requete": false,
+  "nombre_collecte": 831,
+  "nombre_attendu": 831,
+  "complete": true,
+  "statut": "termine",
+  "urls_traitees": [
+    "https://hubeau.eaufrance.fr/api/v1/qualite_eau_potable/resultats_dis",
+    "https://hubeau.eaufrance.fr/api/v1/qualite_eau_potable/resultats_dis?code_departement=78&date_min_prelevement=2025-01-01&date_max_prelevement=2025-01-07&page=2&size=100",
+    "https://hubeau.eaufrance.fr/api/v1/qualite_eau_potable/resultats_dis?code_departement=78&date_min_prelevement=2025-01-01&date_max_prelevement=2025-01-07&page=3&size=100",
+    "https://hubeau.eaufrance.fr/api/v1/qualite_eau_potable/resultats_dis?code_departement=78&date_min_prelevement=2025-01-01&date_max_prelevement=2025-01-07&page=4&size=100",
+    "https://hubeau.eaufrance.fr/api/v1/qualite_eau_potable/resultats_dis?code_departement=78&date_min_prelevement=2025-01-01&date_max_prelevement=2025-01-07&page=5&size=100",
+    "https://hubeau.eaufrance.fr/api/v1/qualite_eau_potable/resultats_dis?code_departement=78&date_min_prelevement=2025-01-01&date_max_prelevement=2025-01-07&page=6&size=100",
+    "https://hubeau.eaufrance.fr/api/v1/qualite_eau_potable/resultats_dis?code_departement=78&date_min_prelevement=2025-01-01&date_max_prelevement=2025-01-07&page=7&size=100",
+    "https://hubeau.eaufrance.fr/api/v1/qualite_eau_potable/resultats_dis?code_departement=78&date_min_prelevement=2025-01-01&date_max_prelevement=2025-01-07&page=8&size=100",
+    "https://hubeau.eaufrance.fr/api/v1/qualite_eau_potable/resultats_dis?code_departement=78&date_min_prelevement=2025-01-01&date_max_prelevement=2025-01-07&page=9&size=100"
+  ],
+  "date_creation": "2026-12-15T14:01:26.963170+00:00",
+  "date_mise_a_jour": "2026-12-15T14:13:40.635403+00:00",
+  "date_fin_collecte": "2026-12-15T14:13:40.635411+00:00"
+}

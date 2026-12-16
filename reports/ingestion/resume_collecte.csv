@@ -1,0 +1,2 @@
+snapshot,departement,date_debut,date_fin,nombre_lots,lots_reussis,lots_echoues,nombre_attendu,nombre_collecte,ecart,taux_completude_pct
+yvelines_2024_2025_v1,78,2024-01-01,2025-12-31,28,28,0,373071,373071,0,100.0

@@ -1,0 +1,14 @@
+{
+  "source": "INSEE",
+  "source_url": "https://www.insee.fr/fr/statistiques/8680726",
+  "millesime_population": 2023,
+  "geographie": "2025-01-01",
+  "fichier": "donnees_communes.csv",
+  "sha256": "ccfe782e04ebde04a1706214157b288a0d055eb3ab913ff9f7bab5a3571f67ab",
+  "taille_octets": 2167955,
+  "nombre_lignes": 34900,
+  "nombre_colonnes": 11,
+  "separateur": ";",
+  "date_collecte": "2026-12-16T00:33:22.984390+00:00",
+  "statut": "SUCCES"
+}
