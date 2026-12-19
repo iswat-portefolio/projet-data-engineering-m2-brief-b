@@ -1,0 +1,50 @@
+{
+  "projet": "AquaData",
+  "responsable_collecte": "Salimata Yasmine TRAORE",
+  "snapshot": "yvelines_2024_2025_v1",
+  "date_generation": "2026-12-16T00:33:28.960475+00:00",
+  "departement": "78",
+  "periode": {
+    "debut": "2024-01-01",
+    "fin": "2025-12-31"
+  },
+  "sources": [
+    {
+      "nom": "Hub'Eau",
+      "nature": "API REST",
+      "url": "https://hubeau.eaufrance.fr/api/v1/qualite_eau_potable/resultats_dis",
+      "format": "JSONL",
+      "fichier": "data\\bronze\\hubeau\\yvelines_2024_2025_v1\\consolidated\\analyses_hubeau_78_2024_2025.jsonl",
+      "nombre_lignes": 373071,
+      "nombre_colonnes": 32,
+      "sha256": "270f3d895fd705cb755ffd065aa9acbf48dddea9fe5a5a628d3f5c475ce35ca6"
+    },
+    {
+      "nom": "INSEE",
+      "nature": "Fichier statique",
+      "format": "CSV",
+      "millesime": 2023,
+      "fichier": "data\\silver\\communes_yvelines_78.csv",
+      "nombre_lignes": 259,
+      "nombre_colonnes": 5,
+      "sha256": "97ce8108f0f1f5e066877f6802490578ec81571c85ec74becc9f4783e7a46108"
+    }
+  ],
+  "correspondance_geographique": {
+    "codes_hubeau": 267,
+    "codes_insee": 259,
+    "codes_communs": 258,
+    "codes_absents": [
+      "28180",
+      "28347",
+      "91435",
+      "91687",
+      "94022",
+      "95388",
+      "95394",
+      "95592",
+      "95651"
+    ],
+    "taux_correspondance_pct": 96.63
+  }
+}

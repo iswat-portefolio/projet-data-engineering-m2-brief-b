@@ -1,0 +1,3 @@
+source,nature,format,nombre_lignes,nombre_colonnes,statut
+Hub'Eau,API REST,JSONL,373071,32,COLLECTE_TERMINEE
+INSEE,Fichier statique,CSV,259,5,COLLECTE_TERMINEE

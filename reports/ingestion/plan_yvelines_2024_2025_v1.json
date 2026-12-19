@@ -1,0 +1,170 @@
+[
+  {
+    "date_debut": "2024-01-01",
+    "date_fin": "2024-01-31",
+    "nombre_attendu": 16439,
+    "periode": "2024-01"
+  },
+  {
+    "date_debut": "2024-02-01",
+    "date_fin": "2024-02-15",
+    "nombre_attendu": 7991,
+    "periode": "2024-02"
+  },
+  {
+    "date_debut": "2024-02-16",
+    "date_fin": "2024-02-29",
+    "nombre_attendu": 10974,
+    "periode": "2024-02"
+  },
+  {
+    "date_debut": "2024-03-01",
+    "date_fin": "2024-03-31",
+    "nombre_attendu": 16373,
+    "periode": "2024-03"
+  },
+  {
+    "date_debut": "2024-04-01",
+    "date_fin": "2024-04-30",
+    "nombre_attendu": 14211,
+    "periode": "2024-04"
+  },
+  {
+    "date_debut": "2024-05-01",
+    "date_fin": "2024-05-16",
+    "nombre_attendu": 7569,
+    "periode": "2024-05"
+  },
+  {
+    "date_debut": "2024-05-17",
+    "date_fin": "2024-05-31",
+    "nombre_attendu": 12222,
+    "periode": "2024-05"
+  },
+  {
+    "date_debut": "2024-06-01",
+    "date_fin": "2024-06-30",
+    "nombre_attendu": 15410,
+    "periode": "2024-06"
+  },
+  {
+    "date_debut": "2024-07-01",
+    "date_fin": "2024-07-31",
+    "nombre_attendu": 13719,
+    "periode": "2024-07"
+  },
+  {
+    "date_debut": "2024-08-01",
+    "date_fin": "2024-08-16",
+    "nombre_attendu": 11792,
+    "periode": "2024-08"
+  },
+  {
+    "date_debut": "2024-08-17",
+    "date_fin": "2024-08-31",
+    "nombre_attendu": 6282,
+    "periode": "2024-08"
+  },
+  {
+    "date_debut": "2024-09-01",
+    "date_fin": "2024-09-30",
+    "nombre_attendu": 15271,
+    "periode": "2024-09"
+  },
+  {
+    "date_debut": "2024-10-01",
+    "date_fin": "2024-10-31",
+    "nombre_attendu": 16621,
+    "periode": "2024-10"
+  },
+  {
+    "date_debut": "2024-11-01",
+    "date_fin": "2024-11-30",
+    "nombre_attendu": 17487,
+    "periode": "2024-11"
+  },
+  {
+    "date_debut": "2024-12-01",
+    "date_fin": "2024-12-31",
+    "nombre_attendu": 10458,
+    "periode": "2024-12"
+  },
+  {
+    "date_debut": "2025-01-01",
+    "date_fin": "2025-01-31",
+    "nombre_attendu": 16395,
+    "periode": "2025-01"
+  },
+  {
+    "date_debut": "2025-02-01",
+    "date_fin": "2025-02-28",
+    "nombre_attendu": 16449,
+    "periode": "2025-02"
+  },
+  {
+    "date_debut": "2025-03-01",
+    "date_fin": "2025-03-31",
+    "nombre_attendu": 15477,
+    "periode": "2025-03"
+  },
+  {
+    "date_debut": "2025-04-01",
+    "date_fin": "2025-04-30",
+    "nombre_attendu": 14872,
+    "periode": "2025-04"
+  },
+  {
+    "date_debut": "2025-05-01",
+    "date_fin": "2025-05-31",
+    "nombre_attendu": 13999,
+    "periode": "2025-05"
+  },
+  {
+    "date_debut": "2025-06-01",
+    "date_fin": "2025-06-30",
+    "nombre_attendu": 12635,
+    "periode": "2025-06"
+  },
+  {
+    "date_debut": "2025-07-01",
+    "date_fin": "2025-07-31",
+    "nombre_attendu": 16898,
+    "periode": "2025-07"
+  },
+  {
+    "date_debut": "2025-08-01",
+    "date_fin": "2025-08-31",
+    "nombre_attendu": 17382,
+    "periode": "2025-08"
+  },
+  {
+    "date_debut": "2025-09-01",
+    "date_fin": "2025-09-30",
+    "nombre_attendu": 13245,
+    "periode": "2025-09"
+  },
+  {
+    "date_debut": "2025-10-01",
+    "date_fin": "2025-10-31",
+    "nombre_attendu": 14633,
+    "periode": "2025-10"
+  },
+  {
+    "date_debut": "2025-11-01",
+    "date_fin": "2025-11-15",
+    "nombre_attendu": 7808,
+    "periode": "2025-11"
+  },
+  {
+    "date_debut": "2025-11-16",
+    "date_fin": "2025-11-30",
+    "nombre_attendu": 10876,
+    "periode": "2025-11"
+  },
+  {
+    "date_debut": "2025-12-01",
+    "date_fin": "2025-12-31",
+    "nombre_attendu": 9583,
+    "periode": "2025-12"
+  }
+]

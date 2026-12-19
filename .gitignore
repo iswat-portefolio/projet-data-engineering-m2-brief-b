@@ -1,1 +1,68 @@
 signalements_usagers.csv
+
+# ==========================================
+# Environnements virtuels
+# ==========================================
+venv/
+venv_de/
+venv_airflow/
+.venv/
+
+# ==========================================
+# Fichiers Python temporaires
+# ==========================================
+__pycache__/
+*.pyc
+*.pyo
+*.bak
+
+# ==========================================
+# Jupyter
+# ==========================================
+.ipynb_checkpoints/
+
+# ==========================================
+# Variables sensibles
+# ==========================================
+.env
+.env.*
+!.env.example
+
+# ==========================================
+# Tests et couverture
+# ==========================================
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# ==========================================
+# Journaux
+# ==========================================
+logs/
+*.log
+
+# ==========================================
+# Donnees brutes
+# ==========================================
+data/raw/*
+!data/raw/.gitkeep
+
+# Pages brutes HubEau
+data/bronze/hubeau/**/page_*.json
+
+# Fichiers consolides volumineux
+data/bronze/hubeau/**/*.jsonl
+
+# Conserver les fichiers Parquet
+!data/bronze/hubeau/**/*.parquet
+
+# ==========================================
+# Fichiers systeme
+# ==========================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Fichier accidentel
+/tion)*

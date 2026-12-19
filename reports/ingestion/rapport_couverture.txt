@@ -1,0 +1,53 @@
+[1m============================= test session starts =============================[0m
+platform win32 -- Python 3.14.0, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\salim\OneDrive\Desktop\Data_engineering\venv_de\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\salim\OneDrive\Desktop\Data_engineering\projet-data-engineering-m2-brief-b
+configfile: pytest.ini
+plugins: anyio-4.16.0, Faker-40.69.0, platformdirs-4.14.9, cov-7.1.0
+[1mcollecting ... [0mcollected 25 items
+
+tests/test_checkpoint.py::test_interruption_reprise_idempotence [32mPASSED[0m[32m   [  4%][0m
+tests/test_communes.py::test_fichier_absent [32mPASSED[0m[32m                       [  8%][0m
+tests/test_communes.py::test_fichier_vide [32mPASSED[0m[32m                         [ 12%][0m
+tests/test_communes.py::test_lecture_csv [32mPASSED[0m[32m                          [ 16%][0m
+tests/test_communes.py::test_conservation_codes_insee [32mPASSED[0m[32m             [ 20%][0m
+tests/test_communes.py::test_collecte_integrite [32mPASSED[0m[32m                   [ 24%][0m
+tests/test_communes.py::test_collecte_idempotente [32mPASSED[0m[32m                 [ 28%][0m
+tests/test_hubeau.py::test_reponse_http_206 [32mPASSED[0m[32m                       [ 32%][0m
+tests/test_hubeau.py::test_retry_http_503 [32mPASSED[0m[32m                         [ 36%][0m
+tests/test_hubeau.py::test_erreur_http_400 [32mPASSED[0m[32m                        [ 40%][0m
+tests/test_hubeau.py::test_retry_apres_timeout [32mPASSED[0m[32m                    [ 44%][0m
+tests/test_hubeau.py::test_json_invalide [32mPASSED[0m[32m                          [ 48%][0m
+tests/test_hubeau.py::test_subdivision_automatique [32mPASSED[0m[32m                [ 52%][0m
+tests/test_ingestion.py::test_couverture_temporelle [32mPASSED[0m[32m               [ 56%][0m
+tests/test_ingestion.py::test_completude_lot [32mPASSED[0m[32m                      [ 60%][0m
+tests/test_ingestion.py::test_detection_page_manquante [32mPASSED[0m[32m            [ 64%][0m
+tests/test_ingestion.py::test_jointure_sans_perte [32mPASSED[0m[32m                 [ 68%][0m
+tests/test_ingestion.py::test_detection_code_commune_duplique [32mPASSED[0m[32m     [ 72%][0m
+tests/test_initialisation.py::test_pytest_fonctionne [32mPASSED[0m[32m              [ 76%][0m
+tests/test_utils.py::test_sha256 [32mPASSED[0m[32m                                  [ 80%][0m
+tests/test_utils.py::test_sha256_fichier_absent [32mPASSED[0m[32m                   [ 84%][0m
+tests/test_utils.py::test_sha256_contenu_modifie [32mPASSED[0m[32m                  [ 88%][0m
+tests/test_utils.py::test_sauvegarde_json [32mPASSED[0m[32m                         [ 92%][0m
+tests/test_utils.py::test_absence_fichier_temporaire [32mPASSED[0m[32m              [ 96%][0m
+tests/test_utils.py::test_actualisation_checkpoint [32mPASSED[0m[32m                [100%][0m
+
+- generated xml file: C:\Users\salim\OneDrive\Desktop\Data_engineering\projet-data-engineering-m2-brief-b\reports\ingestion\resultats_tests.xml -
+=============================== tests coverage ================================
+_______________ coverage: platform win32, python 3.14.0-final-0 _______________
+
+Name                                Stmts   Miss Branch BrPart  Cover   Missing
+-------------------------------------------------------------------------------
+src\ingestion\__init__.py               0      0      0      0   100%
+src\ingestion\collect_communes.py      74     13     26     10    77%   32, 37, 76, 82, 94-110, 173, 179, 204, 226, 236
+src\ingestion\collect_hubeau.py       257     89     84     22    63%   43->exit, 60, 66, 97-115, 134-139, 161-174, 183, 200, 392-398, 430, 438, 446, 462, 470, 484, 517->537, 539, 548, 563, 584, 590, 603, 708-710, 764, 800-923, 928-996
+src\ingestion\config.py                27      2      2      0    86%   62-74
+src\ingestion\run_ingestion.py         51     51     20      0     0%   1-169
+src\ingestion\utils.py                 36      1      6      1    95%   23
+-------------------------------------------------------------------------------
+TOTAL                                 445    156    138     33    61%
+Coverage HTML written to dir reports/coverage
+Coverage XML written to file reports/coverage.xml
+Coverage JSON written to file reports/coverage.json
+[32m============================= [32m[1m25 passed[0m[32m in 1.82s[0m[32m ==============================[0m
+
