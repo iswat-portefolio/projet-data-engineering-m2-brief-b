@@ -1,0 +1,11 @@
+{
+  "projet": "AquaData",
+  "module": "Ingestion",
+  "couverture_globale_pct": 61.41,
+  "instructions_totales": 445,
+  "instructions_couvertes": 289,
+  "instructions_non_couvertes": 156,
+  "branches_totales": 138,
+  "branches_couvertes": 69,
+  "code_sortie_pytest": 0
+}
